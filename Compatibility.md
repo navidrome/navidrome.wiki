@@ -15,6 +15,10 @@
 | _ALBUM/SONGS LISTS_   |||
 | `getAlbumList`         | 1.4.0       | |
 | |||
+| _PLAYLISTS_           |||
+| `getPlaylists`         | 1.7.0       | |
+| `getPlaylist`          | 1.7.0       | |
+| |||
 | _MEDIA RETRIEVAL_     |||
 | `stream`               | 1.5.0       | Random errors when downsampling |
 | `download`             | 1.14.0      | |
@@ -22,4 +26,3 @@
 | |||
 | _USER MANAGEMENT_     |||
 | `getUser`              | 1.14.0      | Hardcoded all roles, ignores `username` parameter|
-
