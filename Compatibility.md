@@ -9,7 +9,7 @@
 | |||
 | _BROWSING_            |||
 | `getMusicFolders`      | 1.14.0      | Hardcoded to just one, configured in `app.conf` |
-| `getIndexes`           | 1.9.0       | Don't support shortcuts |
+| `getIndexes`           | 1.9.0       | Doesn't support shortcuts |
 | `getMusicDirectory`    | 1.4.0       | |
 | |||
 | _ALBUM/SONGS LISTS_   |||
