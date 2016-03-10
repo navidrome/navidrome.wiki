@@ -20,7 +20,7 @@
 | `getPlaylist`          | 1.7.0       | |
 | |||
 | _MEDIA RETRIEVAL_     |||
-| `stream`               | 1.5.0       | Random errors when downsampling |
+| `stream`               | 1.5.0       | Returns wrong content-length when downsampling |
 | `download`             | 1.14.0      | |
 | `getCoverArt`          | 1.14.0      | Only gets embedded artwork |
 | |||
