@@ -15,6 +15,9 @@
 | _ALBUM/SONGS LISTS_   |||
 | `getAlbumList`         | 1.4.0       | |
 | |||
+| _SEARCHING_           |||
+| `search2`              | 1.10.0      | |
+| |||
 | _PLAYLISTS_           |||
 | `getPlaylists`         | 1.7.0       | |
 | `getPlaylist`          | 1.7.0       | |
