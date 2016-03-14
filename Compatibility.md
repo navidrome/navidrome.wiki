@@ -14,6 +14,7 @@
 | |||
 | _ALBUM/SONGS LISTS_   |||
 | `getAlbumList`         | 1.4.0       | |
+| `getStarred`           | 1.8.0       | Only returns starred(loved) albums |
 | |||
 | _SEARCHING_           |||
 | `search2`              | 1.4.0      | |
