@@ -29,7 +29,7 @@
 | `getCoverArt`          | 1.14.0      | Only gets embedded artwork |
 | |||
 | _MEDIA ANNOTATION_    |||
-| `scrobble`             | 1.7.0       | Only local (no Last.FM call). Does not implement NowPlaying (submission=false). Will open iTunes, if it is closed |
+| `scrobble`             | 1.7.0       | No Last.FM support yet. Does not implement NowPlaying (submission=false). Will open iTunes, if it is closed |
 | |||
 | _USER MANAGEMENT_     |||
 | `getUser`              | 1.14.0      | Hardcoded all roles, ignores `username` parameter|
