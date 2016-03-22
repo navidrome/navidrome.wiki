@@ -28,6 +28,7 @@
 | `stream`               | 1.5.0       | Returns wrong content-length when downsampling |
 | `download`             | 1.14.0      | |
 | `getCoverArt`          | 1.14.0      | Only gets embedded artwork |
+| `getAvatar`            | 1.8.0       | Always returns the same image |
 | |||
 | _MEDIA ANNOTATION_    |||
 | `scrobble`             | 1.10.0       | No Last.FM support yet. On submit, will open iTunes, if it is closed |
