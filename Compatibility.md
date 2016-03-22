@@ -13,7 +13,7 @@
 | `getMusicDirectory`    | 1.4.0       | |
 | |||
 | _ALBUM/SONGS LISTS_   |||
-| `getAlbumList`         | 1.4.0       | |
+| `getAlbumList`         | 1.9.0       | |
 | `getStarred`           | 1.8.0       | Only returns starred(loved) albums |
 | `getNowPlaying`        | 1.14.0      | |
 | |||
