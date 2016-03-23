@@ -14,7 +14,7 @@
 | |||
 | _ALBUM/SONGS LISTS_   |||
 | `getAlbumList`         | 1.9.0       | |
-| `getStarred`           | 1.8.0       | Only returns starred(loved) albums |
+| `getStarred`           | 1.8.0       | Don't return any artists, as iTunes does not support starred (loved) artists |
 | `getNowPlaying`        | 1.14.0      | |
 | |||
 | _SEARCHING_           |||
