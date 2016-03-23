@@ -33,6 +33,7 @@
 | _MEDIA ANNOTATION_    |||
 | `star`                 | 1.14.0      | Doesn't work with artists. No ID3 support |
 | `unstar`               | 1.14.0      | Doesn't work with artists. No ID3 support |
+| `setRating`            | 1.14.0      | Doesn't work with artists |
 | `scrobble`             | 1.14.0      | No Last.FM support yet. On submit, will open iTunes, if it is closed |
 | |||
 | _USER MANAGEMENT_     |||
