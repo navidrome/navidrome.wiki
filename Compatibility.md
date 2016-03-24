@@ -19,7 +19,7 @@ not supported by iTunes. Also keep in mind these differences between iTunes+GoSo
 
 
 | ENDPOINT               | NOTES |
-|------------------------|-|
+|------------------------|-------|
 | _SYSTEM_               ||
 | `ping`                 | |
 | `getLicense`           | Always valid ;) |    
