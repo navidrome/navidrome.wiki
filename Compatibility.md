@@ -28,6 +28,7 @@ not supported by iTunes. Also keep in mind these differences between iTunes+GoSo
 | `getMusicFolders`      | Hardcoded to just one, configured in `app.conf` |
 | `getIndexes`           | Doesn't support shortcuts |
 | `getMusicDirectory`    | |
+| `getSong`              | |
 | ||
 | _ALBUM/SONGS LISTS_    ||
 | `getAlbumList`         | |
