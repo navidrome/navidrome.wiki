@@ -44,7 +44,7 @@ not supported by iTunes. Also keep in mind these differences between iTunes+GoSo
 | `getPlaylists`         | |
 | `getPlaylist`          | |
 | `createPlaylist`       | Cannot be used to update playlist |
-| `updatePlaylist`       | Ignores `comment` and `public` parameter, cannot add or remove songs to a smart playlist (obviously) |
+| `updatePlaylist`       | Ignores `comment` and `public` parameter. Cannot add or remove songs to a smart playlist (obviously) |
 | `deletePlaylist`       | |
 | ||
 | _MEDIA RETRIEVAL_      ||
