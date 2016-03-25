@@ -12,7 +12,7 @@ not supported by iTunes. Also keep in mind these differences between iTunes+GoSo
  `submission` param for `scrobble` (DSub does)
 * GoSonic does not mark the song as played by calls to `stream`, only when 
  `scrobble` is called with `submission=true`
-* All media annotation and playlists calls needs iTunes running. GoSonic will 
+* All media annotation and playlists calls need iTunes running. GoSonic will 
  start iTunes if it is closed
 * It can take up to 1 minute for media annotation and playlists calls to be reflected 
  in other endpoint calls 
