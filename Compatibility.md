@@ -36,6 +36,7 @@ not supported by iTunes. Also keep in mind these differences between iTunes+GoSo
 | ||
 | _ALBUM/SONGS LISTS_    ||
 | `getAlbumList`         | |
+| `getAlbumList2`        | |
 | `getStarred`           | Doesn't return any artists, as iTunes does not support starred (loved) artists |
 | `getNowPlaying`        | |
 | ||
