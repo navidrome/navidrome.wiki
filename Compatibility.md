@@ -28,9 +28,10 @@ not supported by iTunes. Also keep in mind these differences between iTunes+GoSo
 | ||
 | _BROWSING_             ||
 | `getMusicFolders`      | Hardcoded to just one, configured in `app.conf` |
-| `getIndexes`           | Doesn't support shortcuts |
+| `getIndexes`           | Doesn't support shortcuts, nor direct children |
 | `getMusicDirectory`    | |
 | `getSong`              | |
+| `getArtists`           | |
 | ||
 | _ALBUM/SONGS LISTS_    ||
 | `getAlbumList`         | |
