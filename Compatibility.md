@@ -32,6 +32,7 @@ not supported by iTunes. Also keep in mind these differences between iTunes+GoSo
 | `getMusicDirectory`    | |
 | `getSong`              | |
 | `getArtists`           | |
+| `getArtist`            | |
 | ||
 | _ALBUM/SONGS LISTS_    ||
 | `getAlbumList`         | |
