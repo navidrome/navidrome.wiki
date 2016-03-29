@@ -41,6 +41,7 @@ not supported by iTunes. Also keep in mind these differences between iTunes+GoSo
 | `getStarred`           | Doesn't return any artists, as iTunes does not support starred (loved) artists |
 | `getStarred2`          | Doesn't return any artists, as iTunes does not support starred (loved) artists |
 | `getNowPlaying`        | |
+| `getRandomSongs`       | Ignores `genre` and `year` parameters |
 | ||
 | _SEARCHING_            ||
 | `search2`              | Doesn't support Lucene queries, only simple auto complete queries |
